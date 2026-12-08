@@ -1,0 +1,13 @@
+easypip
+bbrl
+bbrl_gymnasium
+bbrl_utils
+gymnasium[box2d]
+torch
+omegaconf
+pygame
+numpy
+matplotlib
+scipy
+tensorboard
+jupyter
